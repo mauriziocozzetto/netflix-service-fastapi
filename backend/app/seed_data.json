@@ -1,0 +1,1055 @@
+{
+  "titles": [
+    {
+      "slug": "ombre-di-mezzanotte",
+      "name": "Ombre di Mezzanotte",
+      "description": "Quando una serie di sparizioni sconvolge un tranquillo borgo sul mare, la detective Lucia Ferro torna nella città che aveva giurato di dimenticare. Ogni indizio la avvicina a una verità che qualcuno ha sepolto per vent'anni. Ombre di Mezzanotte è un thriller cupsido dove la luce del giorno non è mai abbastanza.",
+      "year": 2025,
+      "ageRating": "VM18",
+      "duration": "2 Stagioni",
+      "type": "series",
+      "genres": "Thriller,Giallo,Mistero",
+      "match": 98,
+      "image": "/images/ombre-di-mezzanotte.jpg",
+      "featured": true,
+      "top10Rank": 2,
+      "isNew": true,
+      "cast": "Alessia Marconi, Bruno Tessari, Chiara Valente, Marco Di Stefano",
+      "creator": "Elena Russo"
+    },
+    {
+      "slug": "cronache-di-valdarno",
+      "name": "Cronache di Valdarno",
+      "description": "Tre generazioni di una famiglia toscana si scontrano e si amano tra i filari della vigna di famiglia. Una saga calda e dolorosa su terra, memoria e perdono.",
+      "year": 2024,
+      "ageRating": "VM14",
+      "duration": "3 Stagioni",
+      "type": "series",
+      "genres": "Dramma,Famiglia,Romantico",
+      "match": 91,
+      "image": "/images/cronache-di-valdarno.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Rosa Bianchi, Tommaso Levi, Elisa Gatti",
+      "creator": "Paolo Marchetti"
+    },
+    {
+      "slug": "lultima-frontiera",
+      "name": "L'Ultima Frontiera",
+      "description": "Anno 2157. La pilota Sara Kaine guida la prima missione umana oltre il sistema solare, ma ciò che trova oltre la frontiera metterà in discussione cosa significhi essere umani.",
+      "year": 2024,
+      "ageRating": "VM14",
+      "duration": "2h 18m",
+      "type": "movie",
+      "genres": "Sci-Fi,Avventura,Azione",
+      "match": 94,
+      "image": "/images/lultima-frontiera.jpg",
+      "featured": false,
+      "top10Rank": 9,
+      "isNew": false,
+      "cast": "Giulia Amato, David Conti, Priya Nair",
+      "creator": "Fabio Moretti"
+    },
+    {
+      "slug": "la-citta-sommersa",
+      "name": "La Città Sommersa",
+      "description": "Dopo un marea gigantesca, una ingegnera idraulica lotta per salvare i superstiti intrappolati nei sotterranei di una città vecchia che si sta disgregando. Il tempo scorre con la marea.",
+      "year": 2024,
+      "ageRating": "VM14",
+      "duration": "2h 05m",
+      "type": "movie",
+      "genres": "Thriller,Catastrofi,Dramma",
+      "match": 88,
+      "image": "/images/la-citta-sommersa.jpg",
+      "featured": false,
+      "top10Rank": 5,
+      "isNew": false,
+      "cast": "Sofia Palumbo, Renato Albani, Mia Cortese",
+      "creator": "Gino Ferraro"
+    },
+    {
+      "slug": "red-diamonds",
+      "name": "Red Diamonds",
+      "description": "Una ladra leggendaria esce dal ritiro per l'ultimo colpo: il Rubino del Giubileo, sorvegliato da lazer e da un'intera città. Ma quando il piano incrina, scopre che qualcuno della squadra lavora per l'altro campo.",
+      "year": 2025,
+      "ageRating": "VM14",
+      "duration": "1h 52m",
+      "type": "movie",
+      "genres": "Thriller,Crime,Azione",
+      "match": 96,
+      "image": "/images/red-diamonds.jpg",
+      "featured": false,
+      "top10Rank": 1,
+      "isNew": true,
+      "cast": "Valentina Nero, Jack Ferrara, Ade Kowalski",
+      "creator": "Luca Bramanti"
+    },
+    {
+      "slug": "amori-digitali",
+      "name": "Amori Digitali",
+      "description": "Due sconosciuti si innamorano attraverso un app di messaggi anonimi. Ma quando decidono di incontrarsi, le loro vite digitali scricchiano rivelando verità che nessuno dei due era pronto ad affrontare.",
+      "year": 2025,
+      "ageRating": "VM14",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Romantico,Dramma,Teen",
+      "match": 87,
+      "image": "/images/amori-digitali.jpg",
+      "featured": false,
+      "top10Rank": 7,
+      "isNew": true,
+      "cast": "Marta Silvestri, Niccolò Arena, Bea Lombardi",
+      "creator": "Sara De Nisi"
+    },
+    {
+      "slug": "il-codice-templare",
+      "name": "Il Codice Templare",
+      "description": "Un archeologo di fama e una crittografa vaticana seguono una pista di simboli templari attraverso sei paesi. Ogni indizio risolto apre una domanda più pericolosa: chi li sta sempre un passo avanti?",
+      "year": 2023,
+      "ageRating": "VM14",
+      "duration": "2h 11m",
+      "type": "movie",
+      "genres": "Avventura,Mistero,Azione",
+      "match": 90,
+      "image": "/images/il-codice-templare.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Andrea Forti, Nadia Roversi, Carlo Sempreboni",
+      "creator": "Massimo Vitale"
+    },
+    {
+      "slug": "notte-bruta",
+      "name": "Notte Bruta",
+      "description": "Nelle notti piovose di una metropoli del nord, un'unità di polizia anticrimine dà la caccia a uno squartatore che lascia sempre lo stesso biglietto. Il commissario Izzo sa riconoscere la sua scrittura: è la sua.",
+      "year": 2024,
+      "ageRating": "VM18",
+      "duration": "2 Stagioni",
+      "type": "series",
+      "genres": "Crime,Noir,Dramma",
+      "match": 93,
+      "image": "/images/notte-bruta.jpg",
+      "featured": false,
+      "top10Rank": 6,
+      "isNew": false,
+      "cast": "Vito Izzo, Camilla Resti, Sergio Ambrosini",
+      "creator": "Nico Guzzo"
+    },
+    {
+      "slug": "stelle-di-velluto",
+      "name": "Stelle di Velluto",
+      "description": "Al trionfo di un grande teatro d'opera, una giovane cantante proveniente dai sobborghi deve scegliere tra il successo, l'amore e la voce che l'ha sempre guidata. Un musical dedicato a chi sogna in silenzio.",
+      "year": 2024,
+      "ageRating": "T",
+      "duration": "2h 02m",
+      "type": "movie",
+      "genres": "Musicale,Dramma,Romantico",
+      "match": 89,
+      "image": "/images/stelle-di-velluto.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Adriana Vela, Ottavio Mancini, Lena Busi",
+      "creator": "Rita Solari"
+    },
+    {
+      "slug": "il-giardino-dei-segreti",
+      "name": "Il Giardino dei Segreti Perduti",
+      "description": "Quando Ester eredita la villa della nonna, trova una porta coperta d'edera che conduce a un giardino magico. Ma ogni fiore che vi fiorisce ha un prezzo: un ricordo della sua vita sopra.",
+      "year": 2025,
+      "ageRating": "T",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Fantasy,Famiglia,Avventura",
+      "match": 92,
+      "image": "/images/il-giardino-dei-segreti.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Ester Ravelli, Nonna Pia Dossi, Teo Milianti",
+      "creator": "Giorgia Pantaleo"
+    },
+    {
+      "slug": "vertigine",
+      "name": "Vertigine",
+      "description": "Un architetto affetto da insonnia comincia a vedere un'identica copia di sé in luoghi impossibili della propria casa. La scala a spirale del palazzo diventa il confine tra la sua mente e qualcosa di molto più reale.",
+      "year": 2024,
+      "ageRating": "VM18",
+      "duration": "1h 47m",
+      "type": "movie",
+      "genres": "Thriller,Mistero,Horror",
+      "match": 95,
+      "image": "/images/vertigine.jpg",
+      "featured": false,
+      "top10Rank": 4,
+      "isNew": false,
+      "cast": "Ivan Petrelli, Mara Cosenza, Luca Bianchi",
+      "creator": "Dario Sanino"
+    },
+    {
+      "slug": "leredita",
+      "name": "L'Eredità",
+      "description": "Alla morte del padre, quattro fratelli si ritrovano nella villa d'infanzia per dividerne il testamento. Ma tra le foto e le lettere dimenticate emerge una verità sulla famiglia che nessuno di loro sospettava.",
+      "year": 2023,
+      "ageRating": "VM14",
+      "duration": "1h 58m",
+      "type": "movie",
+      "genres": "Dramma,Famiglia",
+      "match": 86,
+      "image": "/images/leredita.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Franco Casadio, Ilaria Dosso, Pietro Mancuso, Anna Levi",
+      "creator": "Silvia Badoni"
+    },
+    {
+      "slug": "regno-di-ghiaccio",
+      "name": "Regno di Ghiaccio",
+      "description": "Al crollo del Grande Sole, sei regni si combattono l'ultimo tetto caldo del mondo. Una guerriera esiliata deve reclamare il trono di ghiaccio prima che il buio eterno scenda sui vivi.",
+      "year": 2025,
+      "ageRating": "VM18",
+      "duration": "2 Stagioni",
+      "type": "series",
+      "genres": "Fantasy,Epico,Avventura",
+      "match": 97,
+      "image": "/images/regno-di-ghiaccio.jpg",
+      "featured": false,
+      "top10Rank": 8,
+      "isNew": true,
+      "cast": "Yara Freddi, Olaf Rensen, Dina Marlow",
+      "creator": "WalterKimani"
+    },
+    {
+      "slug": "sotto-il-vesuvio",
+      "name": "Sotto il Vesuvio",
+      "description": "Pompei, anno 79. Una venditrice di anfore e un legionario romano vivono un amore impossibile mentre il vulcano che tutti ignorano comincia a Respirare. Storia d'amore e fine del mondo in un'epica antica.",
+      "year": 2025,
+      "ageRating": "VM18",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Storico,Dramma,Romantico",
+      "match": 94,
+      "image": "/images/sotto-il-vesuvio.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Livia Pompeia, Caio Rutilo, Elpidia Ressa",
+      "creator": "Michele Sagramoso"
+    },
+    {
+      "slug": "cyber-roma",
+      "name": "Cyber Roma",
+      "description": "Anno 2099. Roma è il capitale mondiale della pubblicità mentale. Quando un hacker ruba il protocollo dei ricordi, un agente con la memoria danneggiata deve recuperarlo prima che la città dimentichi se stessa.",
+      "year": 2024,
+      "ageRating": "VM18",
+      "duration": "2h 14m",
+      "type": "movie",
+      "genres": "Sci-Fi,Azione,Cyberpunk",
+      "match": 93,
+      "image": "/images/cyber-roma.jpg",
+      "featured": false,
+      "top10Rank": 3,
+      "isNew": false,
+      "cast": "Remo X, Aura Saltarelli, Dario Kappa",
+      "creator": "Enzo Villani"
+    },
+    {
+      "slug": "il-cuore-nel-pozzo",
+      "name": "Il Cuore nel Pozzo",
+      "description": "In un cortile del Sud, due vicini di casa si innamorano attraverso un pozzo antico che sembra ascoltare le loro preghiere. Ma una promessa fatta anni prima tra le rispettive famiglie li divide.",
+      "year": 2023,
+      "ageRating": "T",
+      "duration": "1h 49m",
+      "type": "movie",
+      "genres": "Romantico,Dramma",
+      "match": 84,
+      "image": "/images/il-cuore-nel-pozzo.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Nunzia Amalfi, Salvatore Comi, Pina Rodà",
+      "creator": "Teresa Marrone"
+    },
+    {
+      "slug": "oltre-la-nebbia",
+      "name": "Oltre la Nebbia",
+      "description": "Un piccolo paese di montagna resta tagliato dal mondo da una nebbia che non si scioglie. Chi entra nella nebbia torna... ma non è più lo stesso. Una serie horror sulla paura più antica: la vicinanza.",
+      "year": 2025,
+      "ageRating": "VM18",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Horror,Mistero,Soprannaturale",
+      "match": 91,
+      "image": "/images/oltre-la-nebbia.jpg",
+      "featured": false,
+      "top10Rank": 10,
+      "isNew": true,
+      "cast": "Giulia Renzi, Fabio Monti, Elena Sassu",
+      "creator": "Arianna Del Lago"
+    },
+    {
+      "slug": "il-maestro-di-scacchi",
+      "name": "Il Maestro di Scacchi",
+      "description": "Torino, 1963. Un parrucchiere muto scopre di avere un talento incredibile per gli scacchi. Ma per giocare ai massimi livelli dovrà affrontare il più grande rivale d'Europa e i fantasmi del proprio passato.",
+      "year": 2024,
+      "ageRating": "T",
+      "duration": "2h 06m",
+      "type": "movie",
+      "genres": "Biografico,Dramma,Storico",
+      "match": 90,
+      "image": "/images/il-maestro-di-scacchi.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Oscar Muto, Béatrice Han, Gino Volta",
+      "creator": "Carlo Nepi"
+    },
+    {
+      "slug": "avengers-doomsday",
+      "name": "Avengers: Doomsday",
+      "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "year": 2026,
+      "ageRating": "VM14",
+      "duration": "2h 31m",
+      "type": "movie",
+      "genres": "Sci-Fi,Azione,Avventura",
+      "match": 98,
+      "image": "/images/avengers-doomsday.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach",
+      "creator": "Anthony Russo, Joe Russo"
+    },
+    {
+      "slug": "blade-runner-2099",
+      "name": "Blade Runner 2099",
+      "description": "Cinquant’anni dopo gli eventi di Blade Runner 2049, Los Angeles è rinata, ma non per opera dell’umanità. Cora, una fuggitiva che cerca disperatamente di smettere di scappare, assume un’ultima identità: quella di Blade Runner. Costretta a fare squadra con Olwen, una replicante ormai in fin di vita, si mette sulle tracce di un fuggitivo che nasconde una verità che potrebbe far crollare la loro fragile città.",
+      "year": 2026,
+      "ageRating": "VM14",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Sci-Fi,Cyberpunk,Dramma",
+      "match": 94,
+      "image": "/images/blade-runner-2099.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Shara Kim, Sheila Atim, Johnny Harris, Hugo Hamlet, Amy Lennox",
+      "creator": "Silka Luisa"
+    },
+    {
+      "slug": "dune-parte-tre",
+      "name": "Dune - Parte tre",
+      "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "year": 2026,
+      "ageRating": "VM14",
+      "duration": "2h 30m",
+      "type": "movie",
+      "genres": "Sci-Fi,Avventura,Epico",
+      "match": 97,
+      "image": "/images/dune-parte-tre.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson",
+      "creator": "Denis Villeneuve"
+    },
+    {
+      "slug": "ti-presento-i-fotter",
+      "name": "Ti presento i Fotter",
+      "description": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+      "year": 2026,
+      "ageRating": "VM14",
+      "duration": "1h 45m",
+      "type": "movie",
+      "genres": "Commedia,Romantico,Famiglia",
+      "match": 91,
+      "image": "/images/ti-presento-i-fotter.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein, Eduardo Franco, Owen Wilson, Blythe Danner",
+      "creator": "John Hamburg"
+    },
+    {
+      "slug": "buddy",
+      "name": "Buddy",
+      "description": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla folle trasmissione.",
+      "year": 2026,
+      "ageRating": "VM14",
+      "duration": "1h 36m",
+      "type": "movie",
+      "genres": "Horror,Commedia,Fantasy",
+      "match": 90,
+      "image": "/images/buddy.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Keegan-Michael Key, Delaney Quinn, Tristan Borders, Madison Skyy Polan, Caleb Williams, Cristin Milioti, Topher Grace, Patton Oswalt, Michael Shannon",
+      "creator": "Casper Kelly"
+    },
+    {
+      "slug": "hunger-games-lalba-sulla-mietitura",
+      "name": "Hunger Games - L'alba sulla mietitura",
+      "description": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+      "year": 2026,
+      "ageRating": "T",
+      "duration": "2h 39m",
+      "type": "movie",
+      "genres": "Sci-Fi,Azione,Avventura",
+      "match": 96,
+      "image": "/images/hunger-games-lalba-sulla-mietitura.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": true,
+      "cast": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak, Elle Fanning, Kieran Culkin, Kelvin Harrison Jr.",
+      "creator": "Francis Lawrence"
+    },
+    {
+      "slug": "maniac",
+      "name": "Maniac",
+      "description": "Annie Landsberg e Owen Milgrim sono due estranei con storie problematiche che partecipano a una sperimentazione farmaceutica della Neberdine Pharmaceutical Biotech, guidata dai dottori James Mantleray e Azumi Fujita. Il trattamento promette di curare ogni trauma della mente, ma nulla andrà come previsto.",
+      "year": 2018,
+      "ageRating": "VM14",
+      "duration": "1 Stagione",
+      "type": "series",
+      "genres": "Sci-Fi,Dramma,Commedia nera",
+      "match": 95,
+      "image": "/images/maniac.jpg",
+      "featured": false,
+      "top10Rank": null,
+      "isNew": false,
+      "cast": "Emma Stone, Jonah Hill, Justin Theroux, Sonoya Mizuno, Gabriel Byrne, Sally Field",
+      "creator": "Cary Joji Fukunaga, Patrick Somerville"
+    }
+  ],
+  "episodes": [
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 1,
+      "name": "Match anonimo",
+      "duration": "42m",
+      "description": "Due studenti universitari iniziano a chattare su un’app sperimentale senza foto né nomi reali, scoprendo un’intesa immediata."
+    },
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 2,
+      "name": "Notifiche alle tre",
+      "duration": "44m",
+      "description": "Le confidenze notturne si fanno sempre più personali, ma nella vita reale entrambi frequentano la stessa cerchia di amici."
+    },
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 3,
+      "name": "Profilo secondario",
+      "duration": "41m",
+      "description": "Un malinteso sui social mette in dubbio la sincerità di Niccolò, spingendo Marta a cercare indizi sulla sua vera identità."
+    },
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 4,
+      "name": "Ultimo accesso",
+      "duration": "45m",
+      "description": "I due fissano un primo incontro in piazza, ma una rivelazione inaspettata blocca entrambi a pochi metri di distanza."
+    },
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 5,
+      "name": "Modalità aereo",
+      "duration": "43m",
+      "description": "Senza telefoni dopo un guasto al server dell’app, i protagonisti si ritrovano faccia a faccia senza filtri né nickname."
+    },
+    {
+      "titleSlug": "amori-digitali",
+      "season": 1,
+      "number": 6,
+      "name": "Fuori schermo",
+      "duration": "48m",
+      "description": "Cadute tutte le maschere digitali, Marta e Niccolò decidono se il sentimento nato online possa resistere alla realtà."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 1,
+      "name": "Ade",
+      "duration": "1h 3m",
+      "description": "Una retata brutale costringe Cora a infiltrarsi nel Dipartimento di Polizia di L.A. per recuperare un oggetto sequestrato che nasconde un segreto."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 2,
+      "name": "Creatrice di mondi",
+      "duration": "1h 2m",
+      "description": "Nel tentativo di nascondere i propri segreti, Cora e Olwen uniscono le forze per dare la caccia a un collega ribelle."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 3,
+      "name": "Oh, oh, gente",
+      "duration": "56m",
+      "description": "Cora rischia di essere scoperta e di mettere in pericolo anche suo fratello. Olwen deve rievocare il proprio passato con un Replicante scomparso."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 4,
+      "name": "Memoria, vieni qui",
+      "duration": "53m",
+      "description": "Cora e Olwen seguono le tracce dei fuggitivi fino a un nascondiglio a Città del Messico. Mentre ambizioni oscure si scontrano con segreti nascosti, entrambe le donne si trovano a fare i conti con un passato doloroso."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 5,
+      "name": "Mio Signore",
+      "duration": "55m",
+      "description": "Cora indaga sul proprio passato mentre Olwen deve affrontare nuove minacce che la portano a un pericoloso regolamento di conti."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 6,
+      "name": "Uccidi chi uccide",
+      "duration": "51m",
+      "description": "Cora e Olwen stringono un'alleanza precaria per andare alla ricerca di un cimelio perduto. A casa di Cora, vecchi fantasmi e nuovi pericoli si avvicinano minacciosamente. Ma, una volta braccate, devono scegliere: competere o sopravvivere insieme."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 7,
+      "name": "Un bacio ancora, tesoro",
+      "duration": "57m",
+      "description": "A corto di tempo e di alternative, Olwen chiede aiuto a Cora. La loro alleanza instabile viene messa alla prova quando il passato bussa alla porta."
+    },
+    {
+      "titleSlug": "blade-runner-2099",
+      "season": 1,
+      "number": 8,
+      "name": "Condividi la fantasia",
+      "duration": "1h 2m",
+      "description": "A Olwen restano poche ore e Cora tenta disperatamente di recuperare la sua eredità. Quando le ambizioni entrano in conflitto, nessuno ne esce illeso."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 1,
+      "number": 1,
+      "name": "La vendemmia d’ottobre",
+      "duration": "52m",
+      "description": "Il patriarca della tenuta riunisce figli e nipoti per annunciare una decisione che minaccia di spaccare la famiglia."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 1,
+      "number": 2,
+      "name": "Radici profonde",
+      "duration": "48m",
+      "description": "Tommaso affronta i debiti nascosti della cantina mentre Rosa ritrova una lettera del 1974 nella vecchia limonaia."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 1,
+      "number": 3,
+      "name": "Il prezzo della terra",
+      "duration": "50m",
+      "description": "Un consorzio straniero avanza un’offerta milionaria per i filari storici, dividendo i fratelli sulle sorti del casale."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 1,
+      "number": 4,
+      "name": "Pioggia sulle colline",
+      "duration": "55m",
+      "description": "Una tempesta fuori stagione mette a rischio il raccolto e costringe tutti a mettere da parte i rancori per salvare le botti."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 2,
+      "number": 1,
+      "name": "Nuovi innesti",
+      "duration": "49m",
+      "description": "Elisa torna da Milano con un progetto per rilanciare l’azienda, ma si scontra con i metodi tradizionali dello zio."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 2,
+      "number": 2,
+      "name": "La festa del borgo",
+      "duration": "46m",
+      "description": "Durante la sagra di paese riaffiora un vecchio segreto sentimentale che coinvolge due famiglie rivali del Valdarno."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 2,
+      "number": 3,
+      "name": "Annata riservata",
+      "duration": "51m",
+      "description": "Una degustazione internazionale può salvare i conti della tenuta, ma qualcuno sabota le casse destinate a Firenze."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 2,
+      "number": 4,
+      "name": "Sotto i cipressi",
+      "duration": "56m",
+      "description": "Un lutto improvviso riunisce tre generazioni attorno alla tavola di pietra, cambiando per sempre gli equilibri della famiglia."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 3,
+      "number": 1,
+      "name": "Il testamento",
+      "duration": "50m",
+      "description": "L’apertura delle volontà lascia la gestione della vigna a chi nessuno si aspettava, riaccendendo vecchie rivalità."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 3,
+      "number": 2,
+      "name": "Fuoco nei campi",
+      "duration": "47m",
+      "description": "Un incendio doloso lambisce il confine della proprietà; Tommaso sospetta di un ex socio allontanato anni prima."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 3,
+      "number": 3,
+      "name": "L’ultima botte",
+      "duration": "52m",
+      "description": "La verità sul passato di Rosa viene alla luce proprio mentre la tenuta riceve il riconoscimento più ambito."
+    },
+    {
+      "titleSlug": "cronache-di-valdarno",
+      "season": 3,
+      "number": 4,
+      "name": "Oro di Toscana",
+      "duration": "59m",
+      "description": "Una nuova generazione prende in mano i filari, trasformando le ferite del passato in una promessa per il futuro."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 1,
+      "name": "La chiave d’edera",
+      "duration": "44m",
+      "description": "Ester prende possesso della villa della nonna e scopre una porta murata che si apre su una serra illuminata da una luce irreale."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 2,
+      "name": "Il fiore di vetro",
+      "duration": "46m",
+      "description": "Ogni pianta del giardino custodisce un frammento di memoria familiare, ma coglierne una cancella un ricordo reale."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 3,
+      "name": "Radici d’argento",
+      "duration": "43m",
+      "description": "Con l’aiuto di Teo, Ester decifra il diario botanico della nonna scoprendo perché il giardino era stato sigillato."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 4,
+      "name": "La stagione che non esiste",
+      "duration": "47m",
+      "description": "Un fiore dimenticato inizia a sbocciare d’inverno, riportando a galla un segreto sull’infanzia di Ester."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 5,
+      "name": "Semi di memoria",
+      "duration": "45m",
+      "description": "Per salvare i ricordi della madre, Ester deve rinunciare al suo dono più caro e attraversare il labirinto di siepi."
+    },
+    {
+      "titleSlug": "il-giardino-dei-segreti",
+      "season": 1,
+      "number": 6,
+      "name": "Oltre il cancello",
+      "duration": "51m",
+      "description": "All’alba del solstizio il giardino chiede l’ultimo scambio: Ester sceglie cosa ricordare e cosa lasciar fiorire per sempre."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 1,
+      "name": "Il prescelto!",
+      "duration": "40m",
+      "description": "In una New York retro-futuristica, Owen Milgrim convive con la schizofrenia e il peso della sua facoltosa famiglia. Perso il lavoro, si iscrive a una sperimentazione della Neberdine Pharmaceutical Biotech dove incontra l'enigmatica Annie."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 2,
+      "name": "Mulini a vento",
+      "duration": "42m",
+      "description": "Dipendente dalle pillole A della Neberdine, Annie mette in atto un piano rischioso per intrufolarsi nella sperimentazione clinica. Una volta assunta la prima dose, rivive il trauma legato alla sorella Ellie."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 3,
+      "name": "Una giornata no",
+      "duration": "44m",
+      "description": "Dopo le anomalie emerse nei test, Annie e Owen vengono interrogati dal dottor Muramoto, ma un evento improvviso stravolge lo studio clinico. La dottoressa Fujita richiama James Mantleray, mentre il supercomputer GRTA va in crisi."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 4,
+      "name": "Benvenuti da Sebastian pellicce",
+      "duration": "41m",
+      "description": "Un malfunzionamento di GRTA collega le menti di Annie e Owen nella fase della pillola B: i due si ritrovano sposati negli anni Ottanta sulle tracce di un lemure rubato da una famiglia di pellicciai."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 5,
+      "name": "Exactly Like You",
+      "duration": "45m",
+      "description": "Sempre sotto l'effetto della pillola B, Annie e Owen diventano una coppia di truffatori degli anni Quaranta infiltrati in una seduta spiritica per rubare il leggendario cinquantatreesimo capitolo del Don Chisciotte."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 6,
+      "name": "Grossi problemi strutturali",
+      "duration": "43m",
+      "description": "Mentre Owen dubita che il legame con Annie nei sogni sia solo un sintomo della sua malattia, Azumi rivela a James che GRTA soffre di depressione e lo convince a chiedere aiuto a sua madre, la psicologa Greta Mantleray."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 7,
+      "name": "Questa non è una simulazione",
+      "duration": "39m",
+      "description": "Con la pillola C, Annie sogna di essere un'elfa in un mondo fantasy incaricata di accompagnare la sorella al Lago delle Nuvole, mentre Owen si ritrova in una famiglia mafiosa costretto a collaborare con la polizia."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 8,
+      "name": "Il lago delle nuvole",
+      "duration": "40m",
+      "description": "Consapevole di essere dentro un sogno, Annie prosegue il viaggio con Ellie verso il Lago delle Nuvole, mentre Owen scopre il tradimento del fratello e tenta di raggiungerla. Intanto Greta scopre le vere intenzioni di GRTA."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 9,
+      "name": "Utangatta",
+      "duration": "47m",
+      "description": "GRTA prende il controllo del laboratorio bloccando lo staff. Nel nuovo sogno condiviso, Owen è un agente islandese accusato di aver ucciso un alieno e Annie un'agente della CIA: insieme affrontano l'ultima prova per salvare tutti."
+    },
+    {
+      "titleSlug": "maniac",
+      "season": 1,
+      "number": 10,
+      "name": "Opzione C",
+      "duration": "46m",
+      "description": "Terminato l'esperimento, i partecipanti tornano alla realtà. Mentre James e Azumi pagano le conseguenze del caos in laboratorio, Annie scopre cosa è successo a Owen dopo il processo e prende una decisione inaspettata."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 1,
+      "number": 1,
+      "name": "Biglietto rosso",
+      "duration": "53m",
+      "description": "Sotto la pioggia della periferia nord viene ritrovato un corpo con un messaggio vergato a mano: la calligrafia è identica a quella del commissario Izzo."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 1,
+      "number": 2,
+      "name": "Turno di notte",
+      "duration": "49m",
+      "description": "Camilla Resti affianca Izzo nell’analisi forense, notando che l’assassino conosce le procedure interne della squadra."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 1,
+      "number": 3,
+      "name": "Inchiostro fresco",
+      "duration": "51m",
+      "description": "Un secondo biglietto indica un indirizzo collegato a un’operazione antidroga archiviata cinque anni prima."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 1,
+      "number": 4,
+      "name": "Specchio scuro",
+      "duration": "55m",
+      "description": "Izzo affronta i suoi vuoti di memoria mentre l’assassino attira l’intera unità in una vecchia stazione ferroviaria dismessa."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 2,
+      "number": 1,
+      "name": "Senza distintivo",
+      "duration": "50m",
+      "description": "Sospeso dal servizio, Izzo prosegue l’indagine in privato quando un nuovo messaggio riaccende l’incubo in città."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 2,
+      "number": 2,
+      "name": "Linea morta",
+      "duration": "48m",
+      "description": "Una telefonata anonima guida Camilla verso un archivio segreto nascosto nei sotterranei della procura."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 2,
+      "number": 3,
+      "name": "Pioggia acida",
+      "duration": "52m",
+      "description": "Sergio Ambrosini svela il nome dell’informatore che anni prima aveva falsificato le prove per coprire un collega."
+    },
+    {
+      "titleSlug": "notte-bruta",
+      "season": 2,
+      "number": 4,
+      "name": "Fine della corsa",
+      "duration": "57m",
+      "description": "Sul tetto del vecchio tribunale, Izzo si trova davanti l’imitazione perfetta di se stesso e chiude i conti con la verità."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 1,
+      "name": "Il muro bianco",
+      "duration": "46m",
+      "description": "Una coltre di nebbia densa isola il paese alpino di Valscura: tutte le comunicazioni con la valle si interrompono."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 2,
+      "name": "Chi torna dal bosco",
+      "duration": "48m",
+      "description": "Il primo abitante disperso riappare in piazza illeso, ma nessuno riesce a spiegare il suo sguardo vuoto e il silenzio ostinato."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 3,
+      "name": "Voci nella radio",
+      "duration": "45m",
+      "description": "Giulia capta frequenze distorte che ripetono conversazioni avvenute giorni prima, prima ancora che la nebbia scendesse."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 4,
+      "name": "La campana muta",
+      "duration": "50m",
+      "description": "Gli abitanti si dividono tra chi vuole restare barricato in chiesa e chi tenta di attraversare il passo a piedi."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 5,
+      "name": "La casa sul torrente",
+      "duration": "49m",
+      "description": "Fabio ed Elena scoprono nel vecchio mulino i registri di una quarantena identica avvenuta esattamente un secolo prima."
+    },
+    {
+      "titleSlug": "oltre-la-nebbia",
+      "season": 1,
+      "number": 6,
+      "name": "Quando si dirada",
+      "duration": "54m",
+      "description": "La nebbia si ritira all’improvviso sulle cime, lasciando il paese di fronte a una verità impossibile da accettare."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 1,
+      "number": 1,
+      "name": "Ritorno alla scogliera",
+      "duration": "51m",
+      "description": "Dopo vent’anni di assenza, la detective Lucia Ferro rientra nel borgo per indagare sulla scomparsa di una giovane biologa marina."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 1,
+      "number": 2,
+      "name": "La barca senza nome",
+      "duration": "47m",
+      "description": "Un peschereccio alla deriva porta a galla un vecchio taccuino con le iniziali di persone sparite negli anni Novanta."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 1,
+      "number": 3,
+      "name": "Marea bassa",
+      "duration": "49m",
+      "description": "Lucia interroga il vecchio custode del faro, ma un black-out improvviso paralizza il commissariato proprio durante l’interrogatorio."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 1,
+      "number": 4,
+      "name": "Ciò che il mare restituisce",
+      "duration": "54m",
+      "description": "Nelle grotte sotto il promontorio emerge una prova legata al passato della famiglia Ferro, costringendo Lucia a scegliere chi proteggere."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 2,
+      "number": 1,
+      "name": "L’inverno del porto",
+      "duration": "50m",
+      "description": "Un anno dopo, una nuova lettera anonima riapre il fascicolo sul vecchio cantiere navale chiuso dopo l’incendio del 2005."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 2,
+      "number": 2,
+      "name": "Doppio turno",
+      "duration": "46m",
+      "description": "Bruno Tessari scopre che le registrazioni delle telecamere comunali sono state manomesse dall’interno."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 2,
+      "number": 3,
+      "name": "Nebbia sul molo",
+      "duration": "48m",
+      "description": "Un testimone chiave accetta di parlare a mezzanotte, ma all’appuntamento si presenta qualcuno che Lucia credeva morto."
+    },
+    {
+      "titleSlug": "ombre-di-mezzanotte",
+      "season": 2,
+      "number": 4,
+      "name": "Prima dell’alba",
+      "duration": "58m",
+      "description": "La resa dei conti tra i vicoli del borgo svela finalmente chi ha orchestrato le sparizioni per oltre due decenni."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 1,
+      "number": 1,
+      "name": "L’eclissi del Grande Sole",
+      "duration": "56m",
+      "description": "Mentre il ghiaccio avanza sui sei regni, l’esiliata Yara Freddi riceve l’invito a tornare nella capitale assediata."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 1,
+      "number": 2,
+      "name": "Il patto del Nord",
+      "duration": "52m",
+      "description": "Olaf Rensen guida una spedizione oltre le creste gelate per recuperare l’antica forgia capace di fondere l’acciaio stellare."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 1,
+      "number": 3,
+      "name": "La regina senza corona",
+      "duration": "54m",
+      "description": "Le casate rivali si affrontano nel consiglio d’inverno, ma un tradimento interno consegna le porte della fortezza al nemico."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 1,
+      "number": 4,
+      "name": "La battaglia sul lago ghiacciato",
+      "duration": "61m",
+      "description": "Sotto una tempesta di neve, gli eserciti dei sei regni si scontrano sul ghiaccio sottile per il controllo dell’ultima fonte calda."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 2,
+      "number": 1,
+      "name": "Ceneri sotto la neve",
+      "duration": "55m",
+      "description": "Sopravvissuta all’inverno più lungo, Yara cerca alleati tra i clan nomadi delle montagne orientali."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 2,
+      "number": 2,
+      "name": "Il sigillo di pietra",
+      "duration": "53m",
+      "description": "Dina Marlow decifra le mappe delle gallerie geotermiche che collegano in segreto i palazzi dei sei regni."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 2,
+      "number": 3,
+      "name": "Tradimento a corte",
+      "duration": "57m",
+      "description": "Alla vigilia dell’assalto finale, un’alleanza inaspettata ribalta i rapporti di forza dentro la cittadella di ghiaccio."
+    },
+    {
+      "titleSlug": "regno-di-ghiaccio",
+      "season": 2,
+      "number": 4,
+      "name": "Il trono di brina",
+      "duration": "64m",
+      "description": "Yara reclama la corona tra le guglie gelate e riaccende il fuoco eterno prima che cali la notte definitiva."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 1,
+      "name": "Il mercato delle anfore",
+      "duration": "49m",
+      "description": "Nella Pompei dell’anno 79 d.C., Livia incrocia lo sguardo del legionario Caio durante una rivolta al porto."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 2,
+      "name": "La montagna che respira",
+      "duration": "47m",
+      "description": "Piccoli tremori scuotono le terme mentre i due amanti si incontrano di nascosto fuori dalle mura cittadine."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 3,
+      "name": "Vino e cenere",
+      "duration": "50m",
+      "description": "Il comandante della guarnigione sospetta di Caio e affida a Livia una consegna rischiosa alle pendici del vulcano."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 4,
+      "name": "Segni nel cielo",
+      "duration": "48m",
+      "description": "Le sorgenti si prosciugano all’improvviso, ma i magistrati vietano di diffondere il panico prima dei giochi in anfiteatro."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 5,
+      "name": "L’ora sesta",
+      "duration": "53m",
+      "description": "La colonna di fumo oscura il sole sul golfo; Caio diserta la legione per cercare Livia tra le strade invase dalla pomice."
+    },
+    {
+      "titleSlug": "sotto-il-vesuvio",
+      "season": 1,
+      "number": 6,
+      "name": "Verso il mare",
+      "duration": "56m",
+      "description": "Mentre la pioggia di cenere seppellisce la città, Livia e Caio tentano l’ultima fuga verso le barche sulla costa."
+    }
+  ]
+}

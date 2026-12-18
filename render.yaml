@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: netflix-service-backend
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DATABASE_URL
+        value: sqlite:///./netflix.db
+      - key: JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: COOKIE_SAMESITE
+        value: none
+      - key: AUTO_SEED
+        value: "true"
+      - key: FRONTEND_ORIGINS
+        value: https://netflix-service-frontend.pages.dev
+      - key: FRONTEND_ORIGIN_REGEX
+        value: https://.*\.(pages|workers)\.dev
